@@ -1,0 +1,68 @@
+// ════════════════════════════════════════════════════════════
+// ПОСТРОЙКА: HAMMER (10×10×10)
+// ════════════════════════════════════════════════════════════
+
+private void buildHammerLayer(List<BlockPlacement> list, BlockPos pos, int layer) {
+    if (layer == 0) {
+        addBlock(list, pos, 2, 0, 2, Blocks.COBBLESTONE);
+        addBlock(list, pos, 2, 0, 3, Blocks.COBBLESTONE);
+        addBlock(list, pos, 2, 0, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 0, 5, Blocks.STONE);
+        addBlock(list, pos, 2, 0, 6, Blocks.COBBLESTONE);
+        addBlock(list, pos, 2, 0, 7, Blocks.COBBLESTONE);
+        addBlock(list, pos, 3, 0, 2, Blocks.COBBLESTONE);
+        addBlock(list, pos, 3, 0, 3, Blocks.COBBLESTONE);
+        addBlock(list, pos, 3, 0, 4, Blocks.STONE);
+        addBlock(list, pos, 3, 0, 5, Blocks.STONE);
+        addBlock(list, pos, 3, 0, 6, Blocks.COBBLESTONE);
+        addBlock(list, pos, 3, 0, 7, Blocks.COBBLESTONE);
+    }
+    if (layer == 1) {
+        addBlock(list, pos, 2, 1, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 1, 5, Blocks.STONE);
+        addBlock(list, pos, 3, 1, 4, Blocks.STONE);
+        addBlock(list, pos, 3, 1, 5, Blocks.STONE);
+    }
+    if (layer == 2) {
+        addBlock(list, pos, 2, 2, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 2, 5, Blocks.STONE);
+        addBlock(list, pos, 3, 2, 4, Blocks.STONE);
+        addBlock(list, pos, 3, 2, 5, Blocks.STONE);
+    }
+    if (layer == 3) {
+        addBlock(list, pos, 2, 3, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 3, 5, Blocks.STONE);
+        addBlock(list, pos, 3, 3, 4, Blocks.STONE);
+        addBlock(list, pos, 3, 3, 5, Blocks.STONE);
+    }
+    if (layer == 4) {
+        addBlock(list, pos, 2, 4, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 4, 5, Blocks.STONE);
+        addBlock(list, pos, 3, 4, 4, Blocks.STONE);
+        addBlock(list, pos, 3, 4, 5, Blocks.STONE);
+    }
+    if (layer == 5) {
+        addBlock(list, pos, 2, 5, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 5, 5, Blocks.STONE);
+        addBlock(list, pos, 3, 5, 4, Blocks.STONE);
+        addBlock(list, pos, 3, 5, 5, Blocks.STONE);
+    }
+    if (layer == 6) {
+        addBlock(list, pos, 2, 6, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 6, 5, Blocks.STONE);
+        addBlock(list, pos, 3, 6, 4, Blocks.STONE);
+        addBlock(list, pos, 3, 6, 5, Blocks.STONE);
+    }
+    if (layer == 7) {
+    }
+    if (layer == 8) {
+    }
+    if (layer == 9) {
+    }
+}
+
+// Материалы:
+Map.of(
+    Items.COBBLESTONE, 8,
+    Items.STONE, 28
+)
