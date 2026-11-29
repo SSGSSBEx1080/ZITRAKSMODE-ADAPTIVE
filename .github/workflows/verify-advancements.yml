@@ -2,7 +2,7 @@ name: Verify Drive advancements
 on:
   push:
     branches: [arena/0dfd9ecf-zitraksmode-adaptive]
-    paths: [.github/workflows/verify-advancements.yml]
+    paths: [.github/workflows/verify-advancements.yml, tools/verify_advancements_drive.py, inventory/advancement-recipe-drive-md5.txt]
   workflow_dispatch:
 permissions:
   contents: write

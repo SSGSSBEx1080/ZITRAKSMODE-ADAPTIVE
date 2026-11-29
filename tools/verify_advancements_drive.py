@@ -78,7 +78,7 @@ def main():
                 with tempfile.NamedTemporaryFile(delete=False) as temp:
                     target = temp.name
                 try:
-                    if not gdown.download(id=id_, output=target, quiet=True):
+                    if not gdown.download(id=id_, output=target, quiet=True, use_cookies=False):
                         return ('failed', name)
                     if digest(Path(target)) != digest(ROOT / name):
                         return ('different', name)
