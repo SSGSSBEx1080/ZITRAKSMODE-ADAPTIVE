@@ -1,0 +1,26 @@
+{
+  "music.adun_trade1": {
+    "sounds": [
+      {
+        "name": "zitraksmode:music/adun_trade1",
+        "stream": true
+      }
+    ]
+  },
+  "music.adun_trade2": {
+    "sounds": [
+      {
+        "name": "zitraksmode:music/adun_trade2",
+        "stream": true
+      }
+    ]
+  },
+  "music.madeinheaven": {
+    "sounds": [
+      {
+        "name": "zitraksmode:music/madeinheaven",
+        "stream": true
+      }
+    ]
+  }
+}
