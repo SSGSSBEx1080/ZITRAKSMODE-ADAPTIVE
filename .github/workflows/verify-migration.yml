@@ -1,0 +1,44 @@
+name: Verify migration
+
+on:
+  push:
+    branches: [arena/0dfd9ecf-zitraksmode-adaptive]
+    paths: [.github/workflows/verify-migration.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  jar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: arena/0dfd9ecf-zitraksmode-adaptive
+          lfs: false
+          persist-credentials: false
+      - name: Fetch LFS JAR and check integrity
+        run: |
+          set -euo pipefail
+          git lfs pull --include='drive-backup/zitraksmode-1.19.2-1.2.0.jar'
+          f=drive-backup/zitraksmode-1.19.2-1.2.0.jar
+          test "$(stat -c %s "$f")" = 660358356
+          echo "9415cee851162e8f7db530c034152601  $f" | md5sum -c -
+          unzip -tq "$f"
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: arena/0dfd9ecf-zitraksmode-adaptive
+          lfs: false
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Build original project
+        run: ./gradlew build --no-daemon --stacktrace
