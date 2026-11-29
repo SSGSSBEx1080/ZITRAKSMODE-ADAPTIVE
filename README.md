@@ -5,7 +5,7 @@
 ## Состояние проекта
 
 - Перенесены конфигурация Gradle и wrapper, Java-исходники, ресурсы и данные мода.
-- В `src/main/resources/data/zitraksmode/advancements` находятся 231 файл в 31 подпапке: `00_guest`–`29_sandevistan` и `recipes`. Упомянутые в старом отчёте 19 папок также перенесены. Полная пофайловая сверка всего Drive не проводилась.
+- Достижения сверены с папкой на Google Диске: все 231 файл совпадают по путям и содержимому, отсутствующих и лишних файлов нет. Подробности — в [отчёте сверки](inventory/advancement-drive-audit.json). Сверка относится только к достижениям, не ко всему Drive.
 - Архив проекта и готовый JAR сохранены в `drive-backup/` через Git LFS; архив разделён на части. Подробнее — в [LARGE_DRIVE_IMPORT.md](LARGE_DRIVE_IMPORT.md).
 - Тестовая сборка `./gradlew build` прошла в GitHub Actions. JAR из LFS проверен по размеру, MD5 и целостности ZIP: [результаты проверки](https://github.com/SSGSSBEx1080/ZITRAKSMODE-ADAPTIVE/actions/runs/46309814880).
 - Адаптация к другим версиям Minecraft пока не выполнялась.
