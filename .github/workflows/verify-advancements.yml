@@ -20,8 +20,10 @@ jobs:
         shell: bash
         run: |
           set -uo pipefail
+          set +e
           python tools/verify_advancements_drive.py
           result=$?
+          set -e
           if test ! -f inventory/advancement-drive-audit.json; then exit 1; fi
           git add inventory/advancement-drive-audit.json
           if ! git diff --cached --quiet; then
