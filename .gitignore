@@ -19,7 +19,8 @@ build
 
 # other
 eclipse
-run
+# Minecraft runtime data (existing tracked files remain tracked)
+run/
 
 # Files from Forge MDK
 forge*changelog.txt

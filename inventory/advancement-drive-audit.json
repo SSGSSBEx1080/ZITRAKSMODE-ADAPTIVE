@@ -1,0 +1,15 @@
+{
+  "scope": "src/main/resources/data/zitraksmode/advancements",
+  "drive_root_id": "1O2EY_nfNBUJpnxMkPNZX8qWF6Y5kH1l9",
+  "method": "Public Drive file bytes; recipes use Drive API MD5 manifest",
+  "listing_complete": true,
+  "download_failures": [],
+  "missing": [],
+  "different": [],
+  "extra_local": [],
+  "recipe_manifest_count": 61,
+  "nonrecipe_listing_count": 170,
+  "listed_recipe_count": 50,
+  "drive_count": 231,
+  "local_count": 231
+}

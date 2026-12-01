@@ -1,0 +1,60 @@
+name: Import large Drive files
+
+on:
+  push:
+    branches:
+      - arena/0dfd9ecf-zitraksmode-adaptive
+    paths:
+      - .github/workflows/import-large-drive-files.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: large-drive-import-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: github.ref == 'refs/heads/arena/0dfd9ecf-zitraksmode-adaptive'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: arena/0dfd9ecf-zitraksmode-adaptive
+          lfs: false
+          fetch-depth: 1
+      - name: Install downloader
+        run: python -m pip install 'gdown==5.2.0'
+      - name: Download and verify Drive originals
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/drive-import"
+          cd "$RUNNER_TEMP/drive-import"
+          gdown --id 1XHC-DQ1gMl1Sq44vljaU5B1CM222hY7A -O mod.jar
+          printf '%s\n' '9415cee851162e8f7db530c034152601  mod.jar' | md5sum -c -
+          test "$(stat -c %s mod.jar)" = 660358356
+          gdown --id 1wTA0xH9NS3IbH_VFLj8r0S8IO0duw6m8 -O project.zip
+          printf '%s\n' 'c4e10fbece0511c8b2bdc351bcaf3a3d  project.zip' | md5sum -c -
+          test "$(stat -c %s project.zip)" = 3918735277
+      - name: Prepare Git LFS files and commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git lfs install --local --skip-smudge
+          mkdir -p drive-backup
+          cp "$RUNNER_TEMP/drive-import/mod.jar" drive-backup/zitraksmode-1.19.2-1.2.0.jar
+          split --bytes=1G --numeric-suffixes=1 --suffix-length=3 "$RUNNER_TEMP/drive-import/project.zip" drive-backup/project.zip.part
+          git lfs track '/drive-backup/zitraksmode-1.19.2-1.2.0.jar' '/drive-backup/project.zip.part*'
+          git add .gitattributes drive-backup
+          if git diff --cached --quiet; then
+            echo 'Verified files are already tracked; no commit needed.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import verified Drive archive and mod JAR via LFS'
+          git push origin HEAD:refs/heads/arena/0dfd9ecf-zitraksmode-adaptive

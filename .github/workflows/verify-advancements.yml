@@ -1,0 +1,35 @@
+name: Verify Drive advancements
+on:
+  push:
+    branches: [arena/0dfd9ecf-zitraksmode-adaptive]
+    paths: [.github/workflows/verify-advancements.yml, tools/verify_advancements_drive.py, inventory/advancement-recipe-drive-md5.txt]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: arena/0dfd9ecf-zitraksmode-adaptive
+          lfs: false
+      - run: python -m pip install 'gdown==5.2.0'
+      - name: Compare and save results
+        shell: bash
+        run: |
+          set -uo pipefail
+          set +e
+          python tools/verify_advancements_drive.py
+          result=$?
+          set -e
+          if test ! -f inventory/advancement-drive-audit.json; then exit 1; fi
+          git add inventory/advancement-drive-audit.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Record Drive advancement comparison' || exit 1
+            git push origin HEAD:refs/heads/arena/0dfd9ecf-zitraksmode-adaptive || exit 1
+          fi
+          exit "$result"

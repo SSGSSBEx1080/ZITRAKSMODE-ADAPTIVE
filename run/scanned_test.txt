@@ -1,0 +1,76 @@
+// ════════════════════════════════════════════════════════════
+// ПОСТРОЙКА: TEST (10×8×10)
+// ════════════════════════════════════════════════════════════
+
+private void buildTestLayer(List<BlockPlacement> list, BlockPos pos, int layer) {
+    if (layer == 0) {
+        addBlock(list, pos, 1, 0, 1, Blocks.COBBLESTONE);
+        addBlock(list, pos, 1, 0, 2, Blocks.COBBLESTONE);
+        addBlock(list, pos, 1, 0, 3, Blocks.STONE);
+        addBlock(list, pos, 1, 0, 4, Blocks.STONE);
+        addBlock(list, pos, 1, 0, 5, Blocks.COBBLESTONE);
+        addBlock(list, pos, 1, 0, 6, Blocks.COBBLESTONE);
+        addBlock(list, pos, 2, 0, 1, Blocks.COBBLESTONE);
+        addBlock(list, pos, 2, 0, 2, Blocks.COBBLESTONE);
+        addBlock(list, pos, 2, 0, 3, Blocks.STONE);
+        addBlock(list, pos, 2, 0, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 0, 5, Blocks.COBBLESTONE);
+        addBlock(list, pos, 2, 0, 6, Blocks.COBBLESTONE);
+    }
+    if (layer == 1) {
+        addBlock(list, pos, 1, 1, 1, Blocks.COBBLESTONE);
+        addBlock(list, pos, 1, 1, 2, Blocks.COBBLESTONE);
+        addBlock(list, pos, 1, 1, 3, Blocks.STONE);
+        addBlock(list, pos, 1, 1, 4, Blocks.STONE);
+        addBlock(list, pos, 1, 1, 5, Blocks.COBBLESTONE);
+        addBlock(list, pos, 1, 1, 6, Blocks.COBBLESTONE);
+        addBlock(list, pos, 2, 1, 1, Blocks.COBBLESTONE);
+        addBlock(list, pos, 2, 1, 2, Blocks.COBBLESTONE);
+        addBlock(list, pos, 2, 1, 3, Blocks.STONE);
+        addBlock(list, pos, 2, 1, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 1, 5, Blocks.COBBLESTONE);
+        addBlock(list, pos, 2, 1, 6, Blocks.COBBLESTONE);
+    }
+    if (layer == 2) {
+        addBlock(list, pos, 1, 2, 3, Blocks.STONE);
+        addBlock(list, pos, 1, 2, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 2, 3, Blocks.STONE);
+        addBlock(list, pos, 2, 2, 4, Blocks.STONE);
+    }
+    if (layer == 3) {
+        addBlock(list, pos, 1, 3, 3, Blocks.STONE);
+        addBlock(list, pos, 1, 3, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 3, 3, Blocks.STONE);
+        addBlock(list, pos, 2, 3, 4, Blocks.STONE);
+    }
+    if (layer == 4) {
+        addBlock(list, pos, 1, 4, 3, Blocks.STONE);
+        addBlock(list, pos, 1, 4, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 4, 3, Blocks.STONE);
+        addBlock(list, pos, 2, 4, 4, Blocks.STONE);
+    }
+    if (layer == 5) {
+        addBlock(list, pos, 1, 5, 3, Blocks.STONE);
+        addBlock(list, pos, 1, 5, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 5, 3, Blocks.STONE);
+        addBlock(list, pos, 2, 5, 4, Blocks.STONE);
+    }
+    if (layer == 6) {
+        addBlock(list, pos, 1, 6, 3, Blocks.STONE);
+        addBlock(list, pos, 1, 6, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 6, 3, Blocks.STONE);
+        addBlock(list, pos, 2, 6, 4, Blocks.STONE);
+    }
+    if (layer == 7) {
+        addBlock(list, pos, 1, 7, 3, Blocks.STONE);
+        addBlock(list, pos, 1, 7, 4, Blocks.STONE);
+        addBlock(list, pos, 2, 7, 3, Blocks.STONE);
+        addBlock(list, pos, 2, 7, 4, Blocks.STONE);
+    }
+}
+
+// Материалы:
+Map.of(
+    Items.COBBLESTONE, 16,
+    Items.STONE, 32
+)

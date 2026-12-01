@@ -1,0 +1,442 @@
+{
+  "json_files_checked": 748,
+  "invalid_json": [],
+  "explicit_local_model_texture_references_checked": 1580,
+  "missing_resources": [
+    {
+      "path": "assets/zitraksmode/models/block/labubu_angel.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_angel.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_anime.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_anime.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_anonymous.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_anonymous.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_black.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_black.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_black_white.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_black_white.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_blue.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_blue.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_booba.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_booba.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_buddha.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_buddha.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_demon.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_demon.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_faseless.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_faseless.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_galactic.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_galactic.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_golden.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_golden.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_green.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_green.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_japanese.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_japanese.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_kazakh.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_kazakh.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_litvin.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_litvin.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_neon.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_neon.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_purple.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_purple.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_rainbow.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_rainbow.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_red.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_red.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_russian.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_russian.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_striped.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_striped.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_top_hat.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_top_hat.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_ukrainian.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_ukrainian.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_white.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_white.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/models/block/labubu_yellow.json",
+      "referenced_by": [
+        "assets/zitraksmode/blockstates/labubu_yellow.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/reinforced_ender_glass.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/ender_button_inventory.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_trail.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_trail.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_trail_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_trail_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e0s0w0.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e0s0w0.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e0s0w0_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e0s0w0_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e0s0w1.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e0s0w1.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e0s0w1_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e0s0w1_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e0s1w0.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e0s1w0.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e0s1w0_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e0s1w0_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e0s1w1.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e0s1w1.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e0s1w1_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e0s1w1_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e1s0w0.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e1s0w0.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e1s0w0_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e1s0w0_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e1s0w1.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e1s0w1.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e1s0w1_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e1s0w1_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e1s1w0.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e1s1w0.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e1s1w0_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e1s1w0_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e1s1w1.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e1s1w1.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n0e1s1w1_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n0e1s1w1_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e0s0w0.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e0s0w0.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e0s0w0_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e0s0w0_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e0s0w1.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e0s0w1.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e0s0w1_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e0s0w1_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e0s1w0.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e0s1w0.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e0s1w0_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e0s1w0_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e0s1w1.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e0s1w1.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e0s1w1_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e0s1w1_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e1s0w0.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e1s0w0.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e1s0w0_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e1s0w0_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e1s0w1.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e1s0w1.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e1s0w1_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e1s0w1_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e1s1w0.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e1s1w0.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e1s1w0_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e1s1w0_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e1s1w1.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e1s1w1.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/salt_wire_n1e1s1w1_lit.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/salt_wire_n1e1s1w1_lit.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/item/iron_sniper.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/item/golden_sniper.json",
+        "assets/zitraksmode/models/item/iron_sniper.json"
+      ]
+    },
+    {
+      "path": "assets/zitraksmode/textures/item/labubu_neon/head_zad_e.png",
+      "referenced_by": [
+        "assets/zitraksmode/models/block/labubu_figurine_neon.json",
+        "assets/zitraksmode/models/item/labubu_neon.json"
+      ]
+    }
+  ],
+  "png_extension_formats": {
+    "jpeg": 9,
+    "png": 918,
+    "webp": 3
+  },
+  "non_png_files_with_png_extension": [
+    {
+      "path": "assets/zitraksmode/textures/block/golden.png",
+      "format": "jpeg"
+    },
+    {
+      "path": "assets/zitraksmode/textures/block/super_tnt.png",
+      "format": "jpeg"
+    },
+    {
+      "path": "assets/zitraksmode/textures/gui/advancements/dynamic_bg.png",
+      "format": "jpeg"
+    },
+    {
+      "path": "assets/zitraksmode/textures/item/labubu_anime/death_note_l.png",
+      "format": "webp"
+    },
+    {
+      "path": "assets/zitraksmode/textures/item/labubu_anime/eyes.png",
+      "format": "webp"
+    },
+    {
+      "path": "assets/zitraksmode/textures/item/labubu_anime/shinobi.png",
+      "format": "jpeg"
+    },
+    {
+      "path": "assets/zitraksmode/textures/item/labubu_anime/whitebeard.png",
+      "format": "webp"
+    },
+    {
+      "path": "assets/zitraksmode/textures/item/labubu_anime/yjiro_hanma.png",
+      "format": "jpeg"
+    },
+    {
+      "path": "assets/zitraksmode/textures/item/labubu_yellow/golden.png",
+      "format": "jpeg"
+    },
+    {
+      "path": "assets/zitraksmode/textures/painting/boobs.png",
+      "format": "jpeg"
+    },
+    {
+      "path": "assets/zitraksmode/textures/painting/epic.png",
+      "format": "jpeg"
+    },
+    {
+      "path": "assets/zitraksmode/textures/painting/vagabond.png",
+      "format": "jpeg"
+    }
+  ]
+}
